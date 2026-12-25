@@ -1,0 +1,51 @@
+{
+  "name": "Si Pojik — Portal Akademik Kampus",
+  "short_name": "Si Pojik",
+  "description": "Aplikasi layanan akademik, absensi GPS, dan surat menyurat kampus Si Pojik.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "theme_color": "#14532d",
+  "background_color": "#14532d",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Layanan Absensi GPS",
+      "short_name": "Absensi",
+      "description": "Buka absensi masuk/pulang berbasis GPS",
+      "url": "/dashboard/absensi",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Surat Menyurat",
+      "short_name": "Surat",
+      "description": "Ajukan atau kelola surat akademik",
+      "url": "/dashboard/surat",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
